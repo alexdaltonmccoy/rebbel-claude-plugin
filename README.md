@@ -14,7 +14,7 @@ On Claude Team and Enterprise, an Owner adds the connector for the organization 
 
 ## What you can ask
 
-- "Set up a brand from my website, rebbel.io"
+- "Set up a brand from my website, rebbel.ai"
 - "Draft this week's posts"
 - "Make the second one shorter and use a different photo"
 - "Launch a campaign for our fall menu"
@@ -38,8 +38,8 @@ The plugin itself runs no code, stores nothing and has no hooks or scripts. It c
 
 ## Help
 
-- Guide: [rebbel.io/mcp/claude](https://rebbel.io/mcp/claude)
-- Support: [rebbel.io/support](https://rebbel.io/support) or support@rebbel.io
+- Guide: [rebbel.ai/mcp/claude](https://rebbel.ai/mcp/claude)
+- Support: [rebbel.ai/support](https://rebbel.ai/support) or support@rebbel.io
 
 ## License
 

@@ -1,14 +1,14 @@
 {
   "name": "rebbel",
   "displayName": "Rebbel",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Plan this week's social posts for your small business from Claude. Rebbel drafts them in your brand's voice for Facebook, Instagram, X, Threads, Bluesky, LinkedIn (personal profile) and Pinterest, and nothing goes out until you say so.",
   "author": {
     "name": "Rebbel, LLC",
     "email": "support@rebbel.io",
-    "url": "https://rebbel.io"
+    "url": "https://rebbel.ai"
   },
-  "homepage": "https://rebbel.io/mcp/claude",
+  "homepage": "https://rebbel.ai/mcp/claude",
   "repository": "https://github.com/alexdaltonmccoy/rebbel-claude-plugin",
   "license": "MIT",
   "keywords": [
@@ -21,8 +21,8 @@
     "mcp"
   ],
   "icon": "./icon.png",
-  "documentationUrl": "https://rebbel.io/mcp/claude",
-  "supportUrl": "https://rebbel.io/support",
+  "documentationUrl": "https://rebbel.ai/mcp/claude",
+  "supportUrl": "https://rebbel.ai/support",
   "privacyPolicyUrl": "https://app.rebbel.io/privacy",
   "termsOfServiceUrl": "https://app.rebbel.io/terms"
 }
