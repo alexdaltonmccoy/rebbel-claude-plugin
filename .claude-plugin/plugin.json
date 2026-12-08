@@ -1,8 +1,8 @@
 {
   "name": "rebbel",
   "displayName": "Rebbel AI",
-  "version": "1.0.2",
-  "description": "Rebbel AI is an AI marketing agent and AI social media manager for small businesses. Review the posts Rebbel has ready in your brand's voice and schedule the ones you want, from Claude.",
+  "version": "1.0.3",
+  "description": "Rebbel AI is an AI marketing agent and AI social media manager for small businesses. Review the posts Rebbel has ready in your brand's voice and schedule the ones you want, from Claude. Its tools can publish and schedule posts, update connected profiles, disconnect accounts, archive or remove items, pause or turn back on your own Google Ads campaigns, and make one-time links for someone else to connect an account or add an image; each acts only when you ask.",
   "author": {
     "name": "Rebbel, LLC",
     "email": "support@rebbel.io",
@@ -20,7 +20,7 @@
     "brand-voice",
     "mcp"
   ],
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://rebbel.ai/mcp/claude",
   "supportUrl": "https://rebbel.ai/support",
   "privacyPolicyUrl": "https://rebbel.ai/privacy",
