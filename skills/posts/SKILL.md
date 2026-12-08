@@ -49,7 +49,7 @@ what Rebbel has ready, make the changes they ask for, and schedule only what the
 ## Good to know
 
 - Channels from chat: Facebook, Instagram, X, Threads, Bluesky, LinkedIn (personal profile) and Pinterest. TikTok and YouTube Shorts are
-  video posts made in the Rebbel dashboard, not from chat.
+  video posts you upload in the Rebbel dashboard, not from chat.
 - Posts here are text, photo and carousel posts.
 - For pricing, plan limits or how to connect an account, call `search` and relay its answer and link. Never guess a number.
 - Relay links the tools return exactly as given.
